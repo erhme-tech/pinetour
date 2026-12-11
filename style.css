@@ -1,0 +1,851 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: enter;
+}
+
+.header {
+  background-color: rgb(13, 48, 56, 0.9);
+  height: 72px;
+  width: 100%;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-container {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  background-color: #d7ed86;
+  border-radius: 999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #17333a;
+  font-size: 14px;
+}
+
+#pinetour {
+  color: white;
+  font-size: 15px;
+}
+
+#mongolia {
+  color: rgb(255, 255, 255, 0.6);
+  font-size: 9px;
+}
+
+.tabs {
+  display: flex;
+  gap: 32px;
+}
+
+.gray-text {
+  color: rgb(255, 255, 255, 0.75);
+  font: 14px;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.white-button {
+  border-radius: 999px;
+  padding: 14px 20px;
+  border-width: 0;
+}
+.main {
+  width: 100%;
+  height: 100vh;
+  background-color: #17333a;
+}
+.hero {
+  height: 94vh;
+  padding: 0 32px 64px 32px;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(9, 37, 43, 0.92) 0%,
+      rgba(9, 37, 43, 0.54) 52%,
+      rgba(9, 37, 43, 0.12) 100%
+    ),
+    linear-gradient(0deg, rgba(9, 37, 43, 0.72) 0%, rgba(9, 37, 43, 0) 48%),
+    url(image/Image\ \(Khuvsgul\ Lake\ beneath\ a\ dramatic\ mountain\ range\).png);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+
+.yellow-text {
+  color: #e3f59a;
+  font-family: Inter;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 16.32px; /* 148.364% */
+  letter-spacing: 1.632px;
+  text-transform: uppercase;
+}
+.main-title {
+  color: #fff;
+  font-family: Inter;
+  font-size: 86px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 84.28px; /* 98% */
+  letter-spacing: -3.87px;
+  width: 800px;
+  margin-top: 24px;
+}
+
+.title-description {
+  color: rgba(255, 255, 255, 0.78);
+  font-family: Inter;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px; /* 160% */
+  letter-spacing: -0.449px;
+  width: 650px;
+  margin-top: 28px;
+}
+
+.button {
+  display: flex;
+  width: 896px;
+  height: 88px;
+  padding-top: 36px;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.yellow-button {
+  color: #17333a;
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 21px; /* 150% */
+  padding: 10px;
+  border: 1px solid #e3f59a;
+  background-color: #e3f59a;
+  border-radius: 999px;
+}
+#glass-button {
+  display: flex;
+  color: white;
+  padding: 14px 24px;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #17333a;
+  background-color: #17333a;
+  border-radius: 999px;
+}
+.season {
+  display: flex;
+  padding: 16px 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  grid-row: 1 / span 1;
+  grid-column: 1 / span 1;
+  justify-self: stretch;
+  color: rgba(255, 255, 255, 0.5);
+  font-family: Inter;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.717px;
+  text-transform: uppercase;
+  width: 300px;
+}
+.qw {
+  display: flex;
+
+  margin-top: 50px;
+  background-color: rgba(13, 48, 56, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  width: 900px;
+}
+#midline {
+  border-right: 1px solid rgba(255, 255, 255, 0.15);
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.section-two {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.section-three {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.container-two {
+  width: 1216px;
+  padding: 115px 32px;
+}
+
+.huvsgul {
+  background-color: white;
+  display: flex;
+  align-items: end;
+  gap: 24px;
+}
+.text1 {
+  color: #236679;
+  font-family: Inter;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 16.32px; /* 148.364% */
+  letter-spacing: 1.632px;
+  text-transform: uppercase;
+}
+.text2 {
+  color: #17333a;
+  text-wrap-style: balance;
+  font-family: Inter;
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 65.92px; /* 103% */
+  letter-spacing: -2.88px;
+}
+.text3 {
+  color: #61757a;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px; /* 175% */
+  letter-spacing: -0.312px;
+}
+.jj {
+  background-image: url(./image/image.png);
+  height: 520px;
+  width: 598px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 32px;
+}
+.og {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 16777200px;
+  background: #d7ed86;
+}
+.lp {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.717px;
+  text-transform: uppercase;
+}
+.ig {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.717px;
+  text-transform: uppercase;
+}
+.ty {
+  color: #fff;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 36px; /* 120% */
+  letter-spacing: -0.75px;
+  /* height: 36px; */
+  width: 206px;
+}
+.qu {
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 171.429% */
+  letter-spacing: -0.15px;
+}
+.dz {
+  border-radius: 16777200px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  width: 197px;
+  height: 30px;
+  color: #fff;
+
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 16px; /* 133.333% */
+}
+.Terkhiin {
+  background-image: url(image/Image\ \(Terkhiin\ Tsagaan\ Lake\ landscape\).png);
+  height: 520px;
+  width: 598px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 32px;
+}
+
+.under {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.65);
+  font-family: Inter;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px;
+  letter-spacing: 1.717px;
+  text-transform: uppercase;
+}
+.cap {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.717px;
+  text-transform: uppercase;
+}
+.nar {
+  color: rgba(255, 255, 255, 0.65);
+  font-family: Inter;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.717px;
+  text-transform: uppercase;
+}
+.nemeh {
+  color: #fff;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 36px; /* 120% */
+  letter-spacing: -0.75px;
+  /* height: 36px; */
+  width: 206px;
+}
+.hasah {
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 171.429% */
+  letter-spacing: -0.15px;
+}
+.ogtorgui {
+  border-radius: 16777200px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  width: 197px;
+  height: 30px;
+  color: #fff;
+
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 16px; /* 133.333% */
+}
+
+.destination-con {
+  display: flex;
+  gap: 20px;
+}
+.tseg {
+  width: 4px;
+
+  height: 4px;
+  border-radius: 16777200px;
+  background: #d7ed86;
+}
+.vitality {
+  background-image: url(image/Image\ \(Khorgiin\ Togoo\ landscape\).png);
+  height: 598px;
+  width: 598px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 32px;
+}
+.Arkhangai {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.Mouz {
+  color: rgba(255, 255, 255, 0.65);
+  font-family: Inter;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.717px;
+  text-transform: uppercase;
+}
+.Navi {
+  width: 4px;
+
+  height: 4px;
+  border-radius: 16777200px;
+  background: #d7ed86;
+}
+.Mongolz {
+  color: rgba(255, 255, 255, 0.65);
+
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.717px;
+  text-transform: uppercase;
+}
+.falcons {
+  color: #fff;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 36px; /* 120% */
+  letter-spacing: -0.75px;
+  /* height: 36px; */
+  width: 206px;
+}
+.Furia {
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 171.429% */
+  letter-spacing: -0.15px;
+}
+.BetBoom {
+  border-radius: 16777200px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  width: 197px;
+  height: 30px;
+  color: #fff;
+
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 16px; /* 133.333% */
+}
+
+.Zywoo {
+  background-image: url(image/Image\ \(Amarbayasgalant\ Monastery\ landscape\).png);
+  height: 598px;
+  width: 598px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding: 32px;
+}
+
+.Spinx {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.Bit {
+  color: rgba(255, 255, 255, 0.65);
+  font-family: Inter;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.717px;
+  text-transform: uppercase;
+}
+.Cobrazera {
+  width: 4px;
+
+  height: 4px;
+  border-radius: 16777200px;
+  background: #d7ed86;
+}
+.Donk {
+  color: rgba(255, 255, 255, 0.65);
+
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.717px;
+  text-transform: uppercase;
+}
+
+.Monesy {
+  color: #fff;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 36px; /* 120% */
+  letter-spacing: -0.75px;
+  /* height: 36px; */
+  width: 206px;
+}
+
+.Yekindar {
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 171.429% */
+  letter-spacing: -0.15px;
+}
+.Zorte {
+  border-radius: 16777200px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  width: 197px;
+  height: 30px;
+  color: #fff;
+
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 16px; /* 133.333% */
+}
+
+.hltv-org {
+  display: flex;
+  gap: 20px;
+}
+.virtuspro {
+  background-color: rgba(230, 240, 239, 1);
+  width: 100%;
+  padding: 115px 32px;
+  display: flex;
+  justify-content: center;
+}
+.legacy {
+  width: 1216px;
+  background-color: white;
+}
+.chinggis-warriors {
+  width: 716px;
+}
+.beight {
+  display: flex;
+  align-items: end;
+  background-color: #e6f0ef;
+  gap: 24px;
+}
+.faze {
+  color: #236679;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 16.32px; /* 150% */
+  letter-spacing: 1.632px;
+  text-transform: uppercase;
+}
+.liquid {
+  color: #17333a;
+
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 65.92px; /* 103% */
+  letter-spacing: -2.88px;
+  width: 500px;
+  height: 132px;
+}
+.bcgame {
+  color: #61757a;
+
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px; /* 175% */
+  letter-spacing: -0.312px;
+  width: 400px;
+}
+.etseg-div {
+  display: flex;
+  gap: 20px;
+  margin-top: 64px;
+  background-color: rgb(191, 230, 173);
+}
+.cardiin-aaw-eej {
+  width: 70%;
+}
+.nurzed {
+}
+.card1 {
+  height: 140px;
+
+  color: rgba(35, 102, 121, 0.25);
+
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 36px; /* 120% */
+  display: flex;
+}
+.card2 {
+  height: 140px;
+
+  color: rgba(35, 102, 121, 0.25);
+
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 36px; /* 120% */
+  display: flex;
+}
+.card3 {
+  height: 140px;
+
+  color: rgba(35, 102, 121, 0.25);
+
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 36px; /* 120% */
+  display: flex;
+}
+.card4 {
+  height: 140px;
+
+  color: rgba(35, 102, 121, 0.25);
+
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 36px; /* 120% */
+  display: flex;
+}
+.card5 {
+  height: 140px;
+
+  color: rgba(35, 102, 121, 0.25);
+
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 36px; /* 120% */
+  display: flex;
+}
+.meta {
+  color: #bd5d32;
+
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.517px;
+  text-transform: uppercase;
+}
+.kei {
+  color: #17333a;
+
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px; /* 140% */
+}
+.esn {
+  color: #53696e;
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 171.429% */
+  letter-spacing: -0.15px;
+}
+.ozen {
+  color: #236679;
+
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 16px; /* 133.333% */
+}
+.gsw {
+  color: #bd5d32;
+
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.517px;
+  text-transform: uppercase;
+}
+.lakers {
+  color: #17333a;
+
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px; /* 140% */
+}
+.boston {
+  color: #53696e;
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 171.429% */
+  letter-spacing: -0.15px;
+}
+.okc {
+  color: #236679;
+
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 16px; /* 133.333% */
+}
+.sgapes {
+  color: #bd5d32;
+
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.517px;
+  text-transform: uppercase;
+}
+
+.bodons {
+  color: #17333a;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px; /* 140% */
+}
+.brothers {
+  color: #53696e;
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 171.429% */
+  letter-spacing: -0.15px;
+}
+.broncos {
+  color: #236679;
+
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 16px; /* 133.333% */
+}
+.munhchin {
+  color: #bd5d32;
+
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.517px;
+  text-transform: uppercase;
+}
+.naranbaatar {
+  color: #17333a;
+
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px; /* 140% */
+}
+.sanjaa {
+  color: #53696e;
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 171.429% */
+  letter-spacing: -0.15px;
+}
+.ariunbold {
+  color: #236679;
+
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 16px; /* 133.333% */
+}
+.nara {
+  color: #bd5d32;
+
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 15px; /* 150% */
+  letter-spacing: 1.517px;
+  text-transform: uppercase;
+}
+.khurelsukh {
+  color: #17333a;
+
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px; /* 140% */
+}
+.nymbaatar {
+  color: #53696e;
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 171.429% */
+  letter-spacing: -0.15px;
+}
+.battulga {
+  color: #236679;
+
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 16px; /* 133.333% */
+}
+.ginjin {
+  background-image: url(image/Image\ \(Remote\ Mongolian\ lake\ and\ mountain\ landscape\).png);
+  height: 620px;
+  width: 380px;
+}
